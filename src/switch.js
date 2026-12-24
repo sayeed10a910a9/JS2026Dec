@@ -1,7 +1,7 @@
 //Switch is the better version of else if ladder or nested if
 
 let browserName = 'ie';
-
+//key will match with the case
 switch (browserName) {
     case 'chrome':
         console.log('chrome is launched');
@@ -23,9 +23,13 @@ switch (browserName) {
         break;
 }
 
+if (marks > 90){
+
+}
 //Conditional Switch case
-let marks = 61;
-switch (true) {
+let marks = 91;
+let flag = true;
+switch (flag) {
     case marks > 90:
         console.log('Grade is A+');
         break;
